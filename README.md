@@ -1,5 +1,9 @@
 # Second Breakfast
 
+[Play Second Breakfast](https://safashaikh.github.io/second-breakfast/) in a browser with WebGL 2. GitHub Actions builds and publishes the site when you push to `main`.
+
+## Local play
+
 Run `npm start` in this folder, then open [http://localhost:5173](http://localhost:5173) in a browser with WebGL 2. The server runs only on this Mac. Press Control-C in the server terminal to stop it.
 
 Choose Simba or Asia under **Your cat**. The browser uses the original animated models from `cat.js`.
