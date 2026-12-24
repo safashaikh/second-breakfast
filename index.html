@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Breakfast · Siberian Cat Simulator</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body><canvas aria-label="Third-person cat simulation"></canvas>
+<main id="menu"><div class="panel">
+<div class="tag">Siberian Cat Simulator</div>
+<h1>Second<br><em>Breakfast</em></h1>
+<p>Explore the house and yard. Win over your humans for extra meals and treats.</p>
+<h2>Your cat</h2>
+<div id="coat"><button><i></i>Simba · Orange</button><button><i></i>Asia · Seal point</button></div>
+<h2>Your household</h2><div id="home"><button>Man</button><button>Woman</button><button>Family</button></div>
+<button id="start" class="primary" disabled>Start game <span>→</span></button>
+<p id="error" role="alert"></p></div></main>
+<section id="hud" hidden><div class="top"><div class="glass"><b id="place"></b><span id="score"></span></div><button id="stats">Stats</button><button id="mute">Sound on</button><button id="pause">Pause</button><button id="finish">End day</button></div>
+<div id="info"><div id="message" role="status"></div><div id="hint"></div>
+<div id="actions" hidden><button>Meow</button><button>Slow blink</button><button>Leg rub</button><button>Purr</button></div>
+<button id="use" hidden></button></div>
+<div id="help">WASD · Move　 Shift · Run　 Space · Jump　 Drag · Look　 E · Use　 1–4 · Ask　 Esc · Controls</div>
+<div id="touch"><div id="stick"><div></div></div><button id="jump">Jump</button></div>
+</section>
+<section id="pausePanel" class="overlay" hidden><div><h2>Game paused</h2>
+<p>Move with WASD. Drag to look around. Shift runs, Ctrl stalks and Space jumps. On touch screens, push the stick to its edge to run.</p>
+<p>Ask a human: 1 / M meows, 2 blinks, 3 / R rubs, 4 / P purrs. E uses objects. F eats, G grooms, Z naps, Tab shows stats.</p>
+<nav><button id="groom">Groom</button><button id="nap">Nap</button><button id="stalk">Stalk</button></nav>
+<button id="resume" class="primary">Resume</button></div></section>
+<section id="statsPanel" class="overlay" hidden><div><h2 id="catName"></h2><p id="meters"></p><p id="objectives"></p><p id="family"></p><button id="back" class="primary">Back to game</button></div></section>
+<section id="end" hidden><div><div class="tag">End of day</div><h1 id="points"></h1><p id="summary"></p><button id="again" class="primary">Play again <span>→</span></button></div></section>
+<script type="module" src="/game.js"></script></body></html>
